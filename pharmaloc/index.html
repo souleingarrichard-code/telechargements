@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Télécharger PharmaLoc</title>
+<meta name="description" content="Téléchargez et installez l'application PharmaLoc Tchad sur votre téléphone. Trouvez vos médicaments dans les pharmacies près de chez vous.">
+<meta property="og:title" content="Télécharger PharmaLoc Tchad"><meta property="og:description" content="Trouvez vos médicaments dans les pharmacies près de chez vous.">
+<meta property="og:image" content="https://souleingarrichard-code.github.io/telechargements/pharmaloc/icon.png"><meta name="theme-color" content="#155E54">
+<link rel="icon" href="icon.png">
+<style>
+:root{--a:#155E54;--a2:#19C39A;--soft:#E7F5F0;--ink:#0F2A25;--mut:#5B6B67;--line:#E3E8E6;--bg:#F6F8F7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,"Segoe UI",Roboto,system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;line-height:1.5}
+.hero{background:linear-gradient(150deg,var(--ink) 0%,var(--a) 60%,var(--a2) 130%);color:#fff;padding:48px 20px 96px;text-align:center;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);right:-180px;top:-200px}
+.wrap{max-width:560px;margin:0 auto;position:relative;z-index:1}
+.icon{width:104px;height:104px;border-radius:26px;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);background:#fff}
+h1{font-size:34px;font-weight:800;letter-spacing:-.02em;margin-top:18px}
+.tag{font-size:17px;opacity:.9;margin-top:6px}
+.ar{font-size:16px;opacity:.75;margin-top:4px;font-family:"Noto Naskh Arabic","Segoe UI",sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.chip{font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22)}
+.card{max-width:560px;margin:-64px auto 0;background:#fff;border-radius:24px;box-shadow:0 20px 50px -24px rgba(15,42,37,.35);padding:24px;position:relative;z-index:2}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:18px;border-radius:16px;border:none;font:700 18px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+.btn svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.p{background:var(--a);color:#fff;box-shadow:0 12px 26px -12px var(--a)}
+.p small{font-weight:500;opacity:.85;font-size:14px}
+.s{background:var(--soft);color:var(--a);margin-top:10px;font-size:16px}
+.note{display:flex;gap:10px;margin-top:16px;padding:14px;border-radius:14px;background:#FFF8E6;border:1px solid #F5DFA3;font-size:14px;color:#6B5313}
+.note b{color:#4A3A0B}
+section{max-width:560px;margin:28px auto 0;padding:0 20px}
+h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin-bottom:12px}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin-bottom:10px;font-size:15px}
+.steps li:before{content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:var(--a);color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+.steps div>b{display:block}
+.steps span{color:var(--mut)}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.feat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;font-size:13px;color:var(--mut)}
+.feat b{display:block;color:var(--ink);font-size:15px;margin-bottom:2px}
+.qr{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px}
+.qr img{width:132px;height:132px;flex:none;border-radius:10px}
+.qr p{font-size:15px;color:var(--mut)}
+.qr b{color:var(--ink);display:block;font-size:16px;margin-bottom:4px}
+.share{margin-top:10px;background:none;border:1.5px solid var(--line);color:var(--ink);font-size:15px;padding:12px}
+.ios{display:none}
+.is-ios .ios{display:block} .is-ios .android{display:none}
+.hl{outline:3px solid var(--a2);outline-offset:3px}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:36px 20px 44px}
+footer a{color:var(--a);font-weight:600;text-decoration:none}
+@media (max-width:420px){.feats{grid-template-columns:1fr}.qr img{width:110px;height:110px}h1{font-size:30px}}
+</style></head>
+<body>
+<header class="hero"><div class="wrap">
+  <img class="icon" src="icon.png" alt="Logo PharmaLoc">
+  <h1>PharmaLoc Tchad</h1>
+  <p class="tag">Trouvez vos médicaments dans les pharmacies près de chez vous.</p>
+  <p class="ar" dir="rtl" lang="ar">ابحث عن دوائك في الصيدليات القريبة منك</p>
+  <div class="chips"><span class="chip">Gratuit</span><span class="chip">Version 3.7</span><span class="chip">Android · 1,2 Mo</span><span class="chip">Français · العربية</span></div>
+</div></header>
+
+<main>
+<div class="card">
+  <div class="android">
+    <a class="btn p" id="dl" href="https://github.com/souleingarrichard-code/telechargements/releases/latest/download/PharmaLoc-Tchad.apk">
+      <svg viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+      <span>Télécharger pour Android <small>· 1,2 Mo</small></span></a>
+    <div class="note"><span>⚠️</span><span>Votre téléphone peut afficher <b>« Appli inconnue »</b> ou <b>« Fichier dangereux »</b>. C'est normal pour une appli installée hors du Play Store : elle vient directement du site officiel PharmaLoc. Appuyez sur <b>Télécharger quand même</b>, puis <b>Installer</b>.</span></div>
+  </div>
+  <div class="ios">
+    <a class="btn p" href="https://pharmaloc-tchad.web.app"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>Ouvrir PharmaLoc dans Safari</span></a>
+    <div class="note"><span>📱</span><span>Sur iPhone, l'appli s'installe depuis Safari : ouvrez le site, touchez <b>Partager</b> <b>⬆︎</b>, puis <b>« Sur l'écran d'accueil »</b>.</span></div>
+  </div>
+  <a class="btn s" href="https://pharmaloc-tchad.web.app">Utiliser la version web</a>
+</div>
+
+<section class="android">
+  <h2>Installer sur Android</h2>
+  <ol class="steps">
+    <li><div><b>Touchez « Télécharger pour Android »</b><span>Le fichier PharmaLoc-Tchad.apk se télécharge (1,2 Mo).</span></div></li>
+    <li><div><b>Ouvrez le fichier téléchargé</b><span>Depuis la notification ou l'appli « Fichiers » ▸ Téléchargements.</span></div></li>
+    <li><div><b>Autorisez l'installation</b><span>Si on vous le demande : <b>Paramètres</b> ▸ activez <b>« Autoriser cette source »</b>, puis revenez.</span></div></li>
+    <li><div><b>Touchez « Installer »</b><span>L'icône PharmaLoc apparaît sur votre écran d'accueil.</span></div></li>
+  </ol>
+</section>
+
+<section class="ios">
+  <h2>Installer sur iPhone</h2>
+  <ol class="steps">
+    <li><div><b>Ouvrez pharmaloc-tchad.web.app dans Safari</b><span>Pas dans Chrome ni dans Facebook.</span></div></li>
+    <li><div><b>Touchez le bouton Partager</b><span>Le carré avec une flèche vers le haut, en bas de l'écran.</span></div></li>
+    <li><div><b>Choisissez « Sur l'écran d'accueil »</b><span>Puis « Ajouter » : l'icône PharmaLoc apparaît comme une vraie appli.</span></div></li>
+  </ol>
+</section>
+
+<section>
+  <h2>Ce que vous pouvez faire</h2>
+  <div class="feats"><div class="feat"><b>Recherche</b>Médicaments, prix et stock en direct</div><div class="feat"><b>Garde</b>Pharmacies de garde la nuit</div><div class="feat"><b>Réservation</b>Réservez et récupérez en pharmacie</div></div>
+</section>
+
+<section>
+  <h2>Partager l'appli</h2>
+  <div class="qr"><img src="qr.png" alt="QR code vers cette page"><p><b>Scannez avec un téléphone</b>Pour ouvrir cette page et installer PharmaLoc. Fonctionne même sans connexion.</p></div>
+  <button class="btn share" id="share">Partager le lien de téléchargement</button>
+</section>
+</main>
+<footer>© 2026 PharmaLoc Tchad · <a href="https://pharmaloc-tchad.web.app">pharmaloc-tchad.web.app</a></footer>
+<script>
+(function(){
+  var ua=navigator.userAgent||'';
+  var ios=/iPhone|iPad|iPod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+  if(ios)document.body.classList.add('is-ios');
+  var link='https://souleingarrichard-code.github.io/telechargements/pharmaloc/';
+  document.getElementById('share').onclick=function(){
+    var data={title:'PharmaLoc Tchad',text:'Téléchargez l’appli PharmaLoc :',url:link};
+    if(navigator.share){navigator.share(data).catch(function(){});return}
+    var b=this;try{navigator.clipboard.writeText(link).then(function(){b.textContent='Lien copié ✓'})}catch(e){prompt('Copiez ce lien :',link)}
+  };
+})();
+</script>
+</body></html>
